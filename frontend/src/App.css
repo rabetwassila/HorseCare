@@ -1,0 +1,127 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.welcome-page {
+  min-height: 100vh;
+  width: 100%;
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(4, 22, 43, 0.35),
+      rgba(4, 15, 30, 0.25),
+      rgba(0, 0, 0, 0.85)
+    ),
+    url("/horse-welcome.jpg");
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.welcome-overlay {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 55px 20px 80px;
+  overflow: hidden;
+}
+
+.welcome-header {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.horse-logo {
+  font-size: 65px;
+  color: #eeb64f;
+  transform: scaleX(-1);
+}
+
+.welcome-header h1 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #f2c66d;
+  margin-top: 5px;
+}
+
+.welcome-header p {
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.welcome-content {
+  margin-top: auto;
+  margin-bottom: 35px;
+  text-align: center;
+  z-index: 2;
+}
+
+.welcome-content h2 {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.welcome-content p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.start-button {
+  width: 220px;
+  padding: 15px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #f8d27d, #e9a83e);
+  color: #17263c;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.start-button span {
+  margin-left: 8px;
+}
+
+.login-button {
+  display: block;
+  margin: 20px auto 0;
+  background: transparent;
+  border: none;
+  color: white;
+  text-decoration: underline;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.golden-wave {
+  position: absolute;
+  bottom: -55px;
+  left: -10%;
+  width: 120%;
+  height: 100px;
+  background: linear-gradient(90deg, #d99b35, #f7d27d);
+  border-radius: 50% 50% 0 0;
+  transform: rotate(-3deg);
+}
+
+@media (min-width: 768px) {
+  .welcome-overlay {
+    max-width: 430px;
+    min-height: 850px;
+    border-radius: 30px;
+  }
+}

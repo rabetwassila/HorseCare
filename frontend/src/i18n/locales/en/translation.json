@@ -1,0 +1,14 @@
+{
+  "welcome": "Welcome to HorseCare",
+  "home": "Home",
+  "horses": "My horses",
+  "market": "Marketplace",
+  "rental": "Horse Rental",
+  "services": "Professionals",
+  "stable": "Boarding",
+  "transport": "Transport",
+  "login": "Login",
+  "register": "Create an account",
+  "logout": "Logout",
+  "language": "Language"
+}
